@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Top Rated | IMDb</title>
+    <!-- Link to css file -->
+    <link rel="stylesheet" href="./style/style.css" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!--Script -->
+    <script src="./js/main.js" type="module"></script>
+    <!-- Google Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <!-- Icons -->
+    <script
+      src="https://kit.fontawesome.com/cacbfb97da.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <!-- Navigation bar -->
+      <nav>
+        <!-- Container -->
+        <div class="container">
+          <!-- Wrapper -->
+          <div class="navbar__wrapper">
+            <!-- Logo -->
+            <a href="index.html">
+              <img class="logo" src="./img/imdb-logo.png" alt="Logo IMDb" />
+            </a>
+            <!-- Searchbar -->
+            <form class="searchbar__wrapper">
+              <span class="material-symbols-outlined searchbar__icon"
+                >search</span
+              >
+              <input
+                id="nav__searchbar"
+                class="searchbar__field"
+                type="search"
+                placeholder="Search a title or date..."
+              />
+            </form>
+            <!-- Searchbar -->
+            <!-- Add to Favorites button -->
+            <div class="navbar__icon--wrapper">
+              <span class="material-symbols-outlined favorite__icon"
+                >bookmark_star</span
+              >
+              <a class="navbar__item" href="favorites.html">Favorite list</a>
+            </div>
+            <!-- Add to Favorites button -->
+          </div>
+          <!-- Wrapper -->
+        </div>
+        <!-- Container -->
+      </nav>
+      <!-- Navigation bar -->
+    </header>
+    <main>
+      <section class="hero__section">
+        <div class="container">
+          <h1 class="hero__title">Top Rated Video Games</h1>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div class="databar">
+            <p id="totalAmountOfGames"></p>
+            <div class="databar__wrapper">
+              <a id="gridViewButton" class="databar__button">
+                <span class="material-symbols-outlined databar__icon"
+                  >grid_view</span
+                >
+              </a>
+              <a id="listViewButton" class="databar__button">
+                <span class="material-symbols-outlined databar__icon"
+                  >lists</span
+                >
+              </a>
+            </div>
+          </div>
+          <div id="showcase__tiles" class="showcase__tiles--grid"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="divider"></div>
+        <div class="footer__grid">
+          <div class="footer__col">
+            <div class="footer__app--wrapper">
+              <div>
+                <img
+                  class="footer__app--logo"
+                  src="./img/imbd-logo-app.png"
+                  alt="App logo IMBd"
+                />
+              </div>
+              <div class="footer__app--badge__wrapper">
+                <img
+                  class="footer__app--badge"
+                  src="./img/apple-store-store-badge.png"
+                  alt="Download Apple Store Badge"
+                />
+                <img
+                  class="footer__app--badge"
+                  src="./img/google-play-store-badge.png"
+                  alt="Download Google Play Store"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="footer__col">
+            <ul>
+              <li>IMDBPro</li>
+              <li>Box Office Mojo</li>
+              <li>Press Room</li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <ul>
+              <li>IMbd Developer</li>
+              <li>Advertising</li>
+              <li>Jobs</li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <ul>
+              <li>Help</li>
+              <li>Privacy Policy</li>
+              <li>Terms & Conditions</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom--wrapper">
+          <div class="footer__logo--wrapper">
+            <img
+              class="footer__logo"
+              src="./img/amazon-logo-white.png"
+              alt="Logo Amazon"
+            />
+            <p class="footer__copyright">© 1990-2025 by IMDb.com, Inc.</p>
+          </div>
+          <div class="footer__social--icons">
+            <i class="fa-brands fa-youtube footer__social--icon"></i>
+            <i class="fa-brands fa-twitch footer__social--icon"></i>
+            <i class="fa-brands fa-tiktok footer__social--icon"></i>
+            <i class="fa-brands fa-facebook footer__social--icon"></i>
+            <i class="fa-brands fa-instagram footer__social--icon"></i>
+            <i class="fa-brands fa-x-twitter footer__social--icon"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
